@@ -2,7 +2,7 @@
 flowchart TD
 
 start@{ shape: "sm-circ", label: "S"}
-input@{ shape: "lean-r", label: "celcius"}
+input@{ shape: "lean-r", label: "celcius = 15"}
 choice@{ shape: "lean-r", label: "choice = 2"}
 var@{ shape: "lean-r",label: "temp"}
 if@{ shape: "diamond", label: "celcius == null"}
