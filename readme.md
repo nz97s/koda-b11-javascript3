@@ -25,10 +25,9 @@ start --> input --> choice -->
 var --> proces1 --> proces2 --> proces3 --> if
 if -- TRUE ---> output5 --> stop
 if -- FALSE --> switch -- TRUE --> output --> stop
-switch -- FALSE --> switch -- TRUE --> output --> stop
 switch -- FALSE --> switch2 -- TRUE --> output2 --> stop
 switch2 -- FALSE --> switch3 -- TRUE --> output3 --> stop
-switch -- FALSE --> switch4 -- TRUE --> output4 --> stop
+switch3 -- FALSE --> switch4 -- TRUE --> output4 --> stop
 switch4 -- FALSE --> else --> output5 --> stop 
 
 
