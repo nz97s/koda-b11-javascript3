@@ -30,4 +30,4 @@ if -- FALSE --> elif -- TRUE --> output --> stop
 elif -- FALSE --> elif2 -- TRUE --> output2 --> stop
 elif2 -- FALSE --> elif3 -- TRUE --> output3 --> stop
 elif3 -- FALSE --> elif4 -- TRUE --> output4 --> stop
-elif4 -- FALSE --> else --> output5 --> stop
+elif4 -- FALSE --> else --> stop
