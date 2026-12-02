@@ -10,15 +10,24 @@ let temp = {
 
 if (celcius == null) {
     console.log("Suhu yang dimasukkan tidak valid!!!")
-} else if ( choice == 1 ) {
-    console.log(celcius + "℃")
-} else if (choice == 2 ) {
-    console.log(temp.f[0].farenheit + "℉")
-}else if (choice == 3 ) {
-    console.log(temp.k[0].kelvin + " K")
-} else if (choice == 4 ) {
-    console.log(temp.r[0].reamur + "°R")
 } else {
-    console.log("Suhu dan pilihan tidak valid")
+    switch (choice) {
+    case 1:
+        console.log(celcius + "℃")
+        break
+    case 2:
+        console.log(temp.f[0].farenheit + "℉")
+        break
+    case 3:
+        console.log(temp.k[0].kelvin + " K")
+        break
+    case 4:
+        console.log(temp.r[0].reamur + "°R")
+        break
+    default:
+          console.log("Suhu dan pilihan tidak valid")
 }
+}
+
+
     
