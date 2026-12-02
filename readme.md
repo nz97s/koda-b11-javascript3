@@ -14,10 +14,10 @@ else@{ shape: "rect", label: "Suhu dan pilihan tidak valid"}
 proces1@{ shape: "rect", label: "f :[{farenheit : ((9/5)*celcius) + 32}]"}
 proces2@{ shape: "rect", label: "k : [{kelvin : celcius + 273.15}]"}
 proces3@{ shape: "rect", label: "r : [{reamur : (4/5) * celcius}]"}
-output@{ shape: "lean-r", label: "celcius + ℃"}
-output2@{ shape: "lean-r", label: "temp.f[0].farenheit + ℉"}
-output3@{ shape: "lean-r", label: "temp.k[0].kelvin +  K"}
-output4@{ shape : "lean-r", label : "temp.r[0].reamur + °R"}
+output@{ shape: "lean-r", label: "celcius + \"℃\""}
+output2@{ shape: "lean-r", label: "temp.f[0].farenheit + \"℉\""}
+output3@{ shape: "lean-r", label: "temp.k[0].kelvin +  \"K\""}
+output4@{ shape : "lean-r", label : "temp.r[0].reamur + \"°R\""}
 output5@{ shape : "lean-r", label : "Suhu yang dimasukkan tidak valid!!!"}
 stop@{ shape: framed-circle, label: "St"}
 
