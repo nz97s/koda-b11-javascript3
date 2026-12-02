@@ -11,9 +11,9 @@ elif2@{ shape: "diamond", label: "choice == 2"}
 elif3@{ shape: "diamond", label: "choice == 3"}
 elif4@{ shape: "diamond", label: "choice == 4"}
 else@{ shape: "lean-r", label: "\"Suhu dan pilihan tidak valid\""}
-proces1@{ shape: "rect", label: "f :[{farenheit : ((9/5)*celcius) + 32}]"}
-proces2@{ shape: "rect", label: "k : [{kelvin : celcius + 273.15}]"}
-proces3@{ shape: "rect", label: "r : [{reamur : (4/5) * celcius}]"}
+proces1@{ shape: "rect", label: "temp.f[0].farenheit : ((9/5)*celcius) + 32"}
+proces2@{ shape: "rect", label: "temp.k[0].kelvin : celcius + 273.15"}
+proces3@{ shape: "rect", label: "temp.r[0].reamur : celcius + 273.15"}
 output@{ shape: "lean-r", label: "celcius + \"℃\""}
 output2@{ shape: "lean-r", label: "temp.f[0].farenheit + \"℉\""}
 output3@{ shape: "lean-r", label: "temp.k[0].kelvin +  \"K\""}
