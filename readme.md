@@ -13,8 +13,8 @@ output3@{ shape: "rect", label: "temp.k[0].kelvin +  K"}
 output4@{ shape : "rect", label : "temp.r[0].reamur + °R"}
 stop@{ shape: framed-circle, label: "St"}
 
-start --> input --> var --> proces1 --> proces2 --> proces3
-input--> output --> stop
+start --> input --> var --> proces1 --> proces2 --> 
+proces3 --> output --> stop
 proces3 --> output2 --> stop
 proces3 --> output3 --> stop
 proces3 --> output4 --> stop
