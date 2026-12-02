@@ -22,7 +22,7 @@ output5@{ shape : "lean-r", label : "Suhu yang dimasukkan tidak valid!!!"}
 stop@{ shape: framed-circle, label: "St"}
 
 start --> input --> choice --> 
-var --> proces1 --> proces2 --> porces3 --> if
+var --> proces1 --> proces2 --> proces3 --> if
 if -- TRUE ---> output5 --> stop
 if -- FALSE --> elif -- TRUE --> output --> stop
 elif -- FALSE --> elif2 -- TRUE --> output2 --> stop
