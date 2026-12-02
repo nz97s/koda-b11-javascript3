@@ -2,7 +2,7 @@
 flowchart TD
 
 start@{ shape: "sm-circ", label: "S"}
-input@{ shape: "lean-r", label: "Celcius"}
+input@{ shape: "lean-r", label: "celcius"}
 var@{ shape: "lean-r",label: "temp"}
 proces1@{ shape: "rect", label: "Celcius -> Farenheit (((9/5)*celcius) + 32)"}
 proces2@{ shape: "rect", label: "Celcius -> Kelvin (celcius + 273.15)"}
