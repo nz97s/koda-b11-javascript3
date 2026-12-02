@@ -18,7 +18,7 @@ output@{ shape: "lean-r", label: "celcius + ℃"}
 output2@{ shape: "lean-r", label: "temp.f[0].farenheit + ℉"}
 output3@{ shape: "lean-r", label: "temp.k[0].kelvin +  K"}
 output4@{ shape : "lean-r", label : "temp.r[0].reamur + °R"}
-output5@{ shape : "lean-r", label :"Suhu yang dimasukkan tidak valid!!!"}
+output5@{ shape : "lean-r", label : "Suhu yang dimasukkan tidak valid!!!"}
 stop@{ shape: framed-circle, label: "St"}
 
 start --> input --> choice --> 
