@@ -3,9 +3,9 @@
 let celcius = 15
 let choice = 2
 let temp = {
-    f :[{farenheit : ((9/5)*celcius) + 32}],
-    k : [{kelvin : celcius + 273.15}],
-    r : [{reamur : (4/5) * celcius}]
+    f: (9/5) * celcius + 32,
+    k: celcius + 273.15,
+    r: (4/5) * celcius
 }
 
 if (celcius == null) {
